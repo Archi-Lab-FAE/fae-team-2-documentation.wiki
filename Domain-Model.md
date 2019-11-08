@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Archi-Lab-FAE/fae-team-2-documentation/master/pictures/Domain-Model.png)
