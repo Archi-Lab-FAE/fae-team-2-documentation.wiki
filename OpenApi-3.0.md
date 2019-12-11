@@ -1,1 +1,2 @@
-.
+- Das durch Swagger vorhandene Tooling ist ausgereift und leicht nutzbar.
+- yaml-Datei unseres Projekts liegt hier im [GitHub](https://github.com/Archi-Lab-FAE/fae-team-2-documentation/blob/master/schnittstellen/openapi.yaml)
