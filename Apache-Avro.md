@@ -1,1 +1,6 @@
-.
+- Dokumentation der Website ist unzureichend hilfreich im Bezug auf Dokumentation von Events.
+- Es wurde hauptsächlich die Serialisierung von Daten beschrieben und weniger auf Events bezogen.
+- Ist für unseren Zweck funktionsmäßig überladen.
+- Avro wurde nur über AsyncApi priorisiert, da dort das Tooling nicht ausgereift sei. Konnte von uns nicht bestätigt werden.
+- Liefert im Gegensatz zu Avro Editor mit Vorschau.
+- AsyncApi hat die gleiche Syntax wie OpenApi 3.0 und erleichtert somit den Wechsel zwischen beiden Varianten.
