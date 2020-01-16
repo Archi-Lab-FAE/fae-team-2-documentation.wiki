@@ -1,0 +1,1 @@
+[Excel-Datei](https://github.com/Archi-Lab-FAE/fae-team-2-documentation/blob/master/ILA%20as%20an%20ELSI%20Assessment%20Example%2C%202020-01-16.xlsm)
