@@ -5,3 +5,4 @@
 - Schnittstellen Eventdokumentation
   - [OpenApi 3.0](https://github.com/Archi-Lab-FAE/fae-team-2-documentation/wiki/OpenApi-3.0)
   - [Apache Avro](https://github.com/Archi-Lab-FAE/fae-team-2-documentation/wiki/Apache-Avro)
+- [Feature Outlook](https://github.com/Archi-Lab-FAE/fae-team-2-documentation/wiki/Feature-Outlook)
