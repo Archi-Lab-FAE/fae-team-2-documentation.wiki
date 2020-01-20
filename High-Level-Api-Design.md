@@ -1,3 +1,9 @@
+### Die aktuelle Dokumentation ist [hier](https://api.fae.archi-lab.io/team-2/swagger-ui.html) abrufbar.
+
+
+
+Ursprüngliche Konzeption. [**DEPRECATED**]
+
 |Ressource  |Verb |URI |Semantik |Contenttype-Request | Contenttype-Response |
 |-----------|-----|----|---------|--------------------|----------------------|
 |Zone||||
