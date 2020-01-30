@@ -1,0 +1,7 @@
+Aufgabe: Reflexion, ob NodeRed als µFrontend für unser Projekt angemessen ist.
+
+NodeRed bietet die Möglichkeit, eine einfache grafische Oberfläche zu implementieren. Während dieser Implementierung entstanden verschiedene Probleme, wie wechselseitige Änderungen, die von anderen Teams nicht gemerkt wurden. Dadurch gingen Änderungen verloren. Dies entstand vor allem dadurch, dass teilweise die automatischen Mergeversuche fehlschlugen, obwohl nur eine einzige Person im eigenen Bereich Änderungen vollzogen hat. Auch wurden bei Gesprächen mit anderen Teams festgestellt, dass es große Überschneidungen zwischen einzelnen Problemfeldern existierten. ,
+
+Im Vortrag wurde das Konzept der Gilde erläutert. Dabei handelt es sich um eine Gruppe von Leuten, welche für aus verschiedenen Teams zusammengestellt werden. Jedes Team hat somit einen direkten Verantwortlichen/Experten für NodeRed, welcher die Besprechungsergebnisse der Gilde zurück ins Team bringt. Von der Einrichtung einer Gilde hätte auch NodeRed profitiert, da so bekannte Probleme und Lösungen besser zwischen den Teams besprochen werden können.
+
+Ein Weiterer im Vortag erwähnter Punkt, das Ende zu Ende Testen zeigt sich ohne klare Absprachestruktur ebenfalls als schwierig. Kein Team hat sich hier in der Verantwortung gesehen, uns eingeschlossen, frühzeitig an die anderen heranzutreten und dies zu ermöglichen oder anzustoßen.
